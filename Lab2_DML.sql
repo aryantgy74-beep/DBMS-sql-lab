@@ -1,3 +1,4 @@
+labsheet- 2 DML
 CREATE DATABASE IF NOT EXISTS CollegeDB_DML;
 USE CollegeDB_DML;
 
